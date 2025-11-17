@@ -1,5 +1,5 @@
 
-![world-map-app-banner](https://github.com/otahina/Travel-Tracker-FullStack-Project/assets/108225969/3834813c-61cf-42ac-8220-83ecbf732785)
+![world-map-app-banner](https://your-image-url-here.png)
 
 
 ## GlobeMarks is a web application that allows users to log in, visually explore a map of the world, and mark the countries they have visited.
@@ -8,9 +8,7 @@ Using this app, user can create a personalized record of their journeys. All mar
 
 ## Demo Highlights 🎬
 
-
-
-https://github.com/otahina/Travel-Tracker-FullStack-Project/assets/108225969/4dc81ec8-5cfd-43cb-8531-58f54e8d70e1
+[Add your demo video link here]
 
 
 
@@ -63,7 +61,7 @@ The fusion of **Leaflet**'s interactive capabilities with **GeoJSON**'s data rep
 
 **Option 1: Clone the Repository (For Using & Experimenting)**
 ```bash
-git clone https://github.com/otahina/Travel-Tracker-FullStack-Project.git
+git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
 ```
 **Option 2: Fork the Repository (For Contributing)**
 1. Click on the "Fork" button at the top-right corner of this page.
